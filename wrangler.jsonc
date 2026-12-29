@@ -19,6 +19,9 @@
       ]
     }
   ],
+  "ai": {
+    "binding": "AI"
+  },
   "triggers": {
     "crons": [
       "*/5 * * * *"
